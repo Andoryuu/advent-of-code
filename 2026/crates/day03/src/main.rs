@@ -1,10 +1,11 @@
 #![feature(test)]
 
-use std::{collections::HashSet, fs};
+use std::fs;
 
 use anyhow::{Ok, Result};
 use itertools::Itertools;
 use num::Integer;
+use rustc_hash::FxHashSet;
 
 fn main() -> Result<()> {
     let input = fs::read_to_string("./crates/day03/_data/input.txt")?;
@@ -17,7 +18,7 @@ fn main() -> Result<()> {
 
 fn process_part_1(input: &str) -> Result<String> {
     let trees = parse(input);
-    let tree_map: HashSet<_> = HashSet::from_iter(
+    let tree_map: FxHashSet<_> = FxHashSet::from_iter(
         trees
             .iter()
             .flat_map(|(row, line)| line.iter().map(move |col| (*row, *col))),
@@ -45,7 +46,7 @@ fn process_part_1(input: &str) -> Result<String> {
 
 fn process_part_2(input: &str) -> Result<String> {
     let trees = parse(input);
-    let tree_map: HashSet<_> = HashSet::from_iter(
+    let tree_map: FxHashSet<_> = FxHashSet::from_iter(
         trees
             .iter()
             .flat_map(|(row, line)| line.iter().map(move |col| (*row, *col))),
