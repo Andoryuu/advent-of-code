@@ -1,5 +1,7 @@
 #![feature(test)]
 
+extern crate test;
+
 use std::{cmp::Ordering, fs, iter::once};
 
 use anyhow::{Ok, Result, anyhow};
@@ -66,9 +68,7 @@ fn color_index(c: char) -> Result<usize> {
 
 #[cfg(test)]
 mod tests {
-    extern crate test;
-
-    use crate::*;
+    use super::*;
     use rstest::*;
     use test::Bencher;
 

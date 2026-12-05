@@ -1,5 +1,7 @@
 #![feature(test)]
 
+extern crate test;
+
 use std::fs;
 
 use anyhow::{Ok, Result, anyhow};
@@ -59,9 +61,7 @@ fn can_instruct(line: &str, instr_len: usize) -> bool {
 
 #[cfg(test)]
 mod tests {
-    extern crate test;
-
-    use crate::*;
+    use super::*;
     use rstest::*;
     use test::Bencher;
 

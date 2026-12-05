@@ -1,5 +1,7 @@
 #![feature(test)]
 
+extern crate test;
+
 use std::fs;
 
 use anyhow::{Result, Ok};
@@ -23,9 +25,7 @@ fn process_part_2(_input: &str) -> Result<String> {
 
 #[cfg(test)]
 mod tests {
-    extern crate test;
-
-    use crate::*;
+    use super::*;
     use rstest::*;
     use test::Bencher;
 

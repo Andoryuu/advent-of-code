@@ -1,5 +1,7 @@
 #![feature(test)]
 
+extern crate test;
+
 use std::fs;
 
 use anyhow::{Ok, Result};
@@ -46,9 +48,7 @@ fn get_sorted_by_count(input: &str) -> Vec<u64> {
 
 #[cfg(test)]
 mod tests {
-    extern crate test;
-
-    use crate::*;
+    use super::*;
     use rstest::*;
     use test::Bencher;
 
