@@ -12,6 +12,7 @@ auto_enums.workspace = true
 bitflags.workspace = true
 cached.workspace = true
 fancy-regex.workspace = true
+hotpath.workspace = true
 indexmap.workspace = true
 indicatif.workspace = true
 itertools.workspace = true
@@ -21,6 +22,10 @@ partitions.workspace = true
 rand.workspace = true
 rayon.workspace = true
 rustc-hash.workspace = true
+tap.workspace = true
 
 [lints]
 workspace = true
+
+[features]
+hotpath = ["hotpath/hotpath"]
