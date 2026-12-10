@@ -476,6 +476,29 @@ dependencies = [
 ]
 
 [[package]]
+name = "day10"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "auto_enums",
+ "bitflags",
+ "cached",
+ "fancy-regex",
+ "hotpath",
+ "indexmap",
+ "indicatif",
+ "itertools",
+ "nom",
+ "num",
+ "partitions",
+ "rand",
+ "rayon",
+ "rstest",
+ "rustc-hash",
+ "tap",
+]
+
+[[package]]
 name = "deranged"
 version = "0.5.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
